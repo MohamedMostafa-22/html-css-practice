@@ -1,5 +1,8 @@
 # HTML and CSS Practice
 
+![Types of Computers page (Sheet.html)](docs/screenshot-types-of-computers.png)
+
+
 Two coursework pages written while learning HTML and CSS.
 
 - `Sheet.html` - "Types of Computers": a styled page with a table of computer categories (supercomputer, mainframe, minicomputer, microcomputer, laptop, tablet, smartphone) and a photo of each.
